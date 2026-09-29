@@ -1,0 +1,6 @@
+# One employer per line: ats:board_token [Display Name]
+# ats is greenhouse | lever | ashby. The token is the slug in the company's job-board URL:
+#   boards.greenhouse.io/<token>   jobs.lever.co/<token>   jobs.ashbyhq.com/<token>
+greenhouse:examplecorp Example Corp
+lever:examplestartup Example Startup
+ashby:exampleco Example Co
